@@ -1,0 +1,5 @@
+com\nisargas\webhook\AppConfig.class
+com\nisargas\webhook\StartupRunner.class
+com\nisargas\webhook\SqlSolverService.class
+com\nisargas\webhook\WebhookService.class
+com\nisargas\webhook\WebhookSolverApplication.class
